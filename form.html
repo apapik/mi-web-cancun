@@ -1,0 +1,76 @@
+<!DOCTYPE HTML>
+<html lang=»es»>
+<head>
+<title>Formulario de Reservación de Visita</title>
+<meta charset=»UTF-8″>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="estilospantallagrande.css" type="text/css" media="(min-width: 768px)">
+<link rel="stylesheet" href="estilospantallachica.css" type="text/css" media="(max-width: 767px)">
+
+</head>
+<body class="cuerpo">
+
+<div class="design">
+	<nav class="menu"> 
+        <ul> 
+            <li><a href="index.html">¡¡Visita Cancún!!</a></li> 
+			<li><a href="history.html">Historia del Destino</a></li>
+            <li><a href="atractions.html">Descripción de los atractivos del lugar</a></li>  
+            <li><a href="comments.html">Testimonios de otros visitantes</a></li>  
+            <li><a href="form.html">Formulario de reservación</a></li>  
+            <li><a href="related.html">Información de Hoteles</a></li> 
+        </ul> 
+    </nav> 
+</div>
+
+<div class="container">
+        <h1>Formulario de Reservación de Visita</h1>
+        <form action="/procesar_reservacion" method="post">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="fecha">Fecha de Visita:</label>
+                <input type="date" id="fecha" name="fecha" required>
+            </div>
+            <div class="form-group">
+                <label for="hora">Hora de Visita:</label>
+                <input type="time" id="hora" name="hora" required>
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Mensaje Adicional:</label>
+                <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+            </div>
+            <div class="form-group">
+                <button type="submit">Enviar Reservación</button>
+            </div>
+        </form>
+    </div>
+
+
+<figure style="text-align: center;">
+  <img src="cancun-8661136.png" width="330" height="180" alt="Información de imagenes.com">
+</figure>
+
+<div class="designparagraph">
+<p class="texto"><b>Para mayor información te invitamos a ir a los siguientes enlaces:</b></p>
+</div>
+
+
+	
+</body>
+
+<footer class="formato">
+<b>Contacto:  <a href="mailto:arturo.delgado9058@alumnos.udg.mx">Send email to arturo.delgado9058</a>
+<b>Autor:  Arturo Papik Delgado García</a>
+<b>Curso:  Conceptualización de servicios en la nube</a>
+<b>Código:  IH719_2026A</a>
+</b>
+</footer>
+
+</html>
